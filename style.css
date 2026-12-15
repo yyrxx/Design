@@ -27,71 +27,77 @@ img{max-width:100%}
 @media(max-width:340px){.top-actions .live-dot{display:none}.gallery{grid-template-columns:1fr}.logo-image{height:210px}.hero h1{font-size:35px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 
+/* Advertisement */
 .ad-container {
-    width: min(92%, 900px);
+    width: 92%;
+    max-width: 900px;
     margin: 25px auto;
-    position: relative;
+    direction: rtl;
     font-family: inherit;
 }
 
 .ad-label {
     display: block;
-    font-size: 10px;
-    color: #999;
-    margin-bottom: 6px;
-    text-align: right;
+    margin-bottom: 7px;
+    font-size: 11px;
+    color: #888;
 }
 
-.ad-content {
+.ad-box {
     display: flex;
     align-items: center;
     gap: 14px;
-    padding: 14px 18px;
-    border: 1px solid rgba(150, 150, 150, .2);
+    padding: 13px 16px;
+    border: 1px solid rgba(128, 128, 128, 0.22);
     border-radius: 14px;
-    background: rgba(150, 150, 150, .04);
+    background: transparent;
     color: inherit;
     text-decoration: none;
-    transition: .2s ease;
+    transition: border-color 0.2s ease;
 }
 
-.ad-content:hover {
-    border-color: rgba(150, 150, 150, .5);
-    transform: translateY(-2px);
+.ad-box:hover {
+    border-color: rgba(128, 128, 128, 0.6);
 }
 
 .ad-logo {
-    width: 52px;
-    height: 52px;
+    width: 54px;
+    height: 54px;
     flex-shrink: 0;
-    border-radius: 12px;
-    display: grid;
-    place-items: center;
-    background: rgba(130, 100, 255, .10);
-    color: #987aff;
-    font-size: 12px;
-    font-weight: bold;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    border-radius: 10px;
+    background: rgba(128, 128, 128, 0.08);
 }
 
-.ad-info {
+.ad-logo img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.ad-details {
     display: flex;
     flex-direction: column;
     gap: 5px;
     flex: 1;
 }
 
-.ad-info strong {
+.ad-details strong {
     font-size: 14px;
+    font-weight: 600;
 }
 
-.ad-info small {
-    font-size: 11px;
-    opacity: .6;
+.ad-details span {
+    font-size: 12px;
+    opacity: 0.65;
 }
 
 .ad-arrow {
     font-size: 20px;
-    opacity: .5;
+    opacity: 0.5;
 }
 
 @media (max-width: 480px) {
@@ -100,13 +106,13 @@ img{max-width:100%}
         margin: 18px auto;
     }
 
-    .ad-content {
-        padding: 11px 13px;
+    .ad-box {
+        padding: 11px;
         gap: 10px;
     }
 
     .ad-logo {
-        width: 44px;
-        height: 44px;
+        width: 46px;
+        height: 46px;
     }
-      }
+}
